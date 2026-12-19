@@ -1,0 +1,10 @@
+.env
+.venv/
+data/
+embeddings/
+arxiv-metadata-oai-snapshot.json
+arxiv.zip
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
